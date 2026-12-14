@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Glow & Grace Beauty Store | Skincare, Makeup & Haircare</title>
+  <meta name="description" content="Shop skincare, makeup and haircare essentials at Glow & Grace Beauty Store. Discover cleansers, serums, moisturizers, lipsticks and more.">
+  <meta name="keywords" content="beauty products, skincare, makeup, haircare, face serum, moisturizer, lipstick, beauty store">
+  <meta name="author" content="Glow & Grace Beauty Store">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/">
+  <meta property="og:title" content="Glow & Grace Beauty Store">
+  <meta property="og:description" content="Everyday beauty, a little extra glow. Shop skincare, makeup and haircare.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#fff5f7">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--pink:#e9799c;--rose:#a83d62;--ink:#33252b;--muted:#806e75;--cream:#fff8f8;--line:#f0dfe5}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font-family:'DM Sans',sans-serif}
+    a{color:inherit;text-decoration:none}button,input,select{font:inherit}.topline{background:#4a2937;color:white;text-align:center;padding:9px;font-size:12px;letter-spacing:.7px}
+    header{position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav{max-width:1160px;margin:auto;padding:16px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .logo{font:700 25px 'Playfair Display';color:var(--rose)}.logo span{color:var(--pink)}
+    nav{display:flex;gap:26px;font-size:13px;font-weight:600;color:#624d55}nav a:hover{color:var(--pink)}
+    .cartbtn,.primary{border:0;background:var(--rose);color:#fff;padding:12px 18px;border-radius:30px;cursor:pointer;font-weight:700}.cartbtn{padding:10px 16px}
+    .hero{background:linear-gradient(110deg,#fff0f3,#fce4eb 55%,#f7d8e3);min-height:450px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;padding:55px max(6vw,22px);overflow:hidden}
+    .eyebrow{color:var(--rose);font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase}.hero h1{font:700 clamp(38px,5vw,62px)/1.08 'Playfair Display';max-width:590px;margin:15px 0}.hero p{color:#725c65;line-height:1.8;max-width:480px;font-size:15px}
+    .hero-art{min-height:330px;display:flex;align-items:center;justify-content:center;position:relative}.orb{width:min(340px,75vw);height:min(340px,75vw);border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0 8%,#f7cbd8 9% 42%,#e89ab4 75%);display:grid;place-items:center;box-shadow:0 25px 60px #a83d6225}
+    .bottle{width:115px;height:210px;background:linear-gradient(90deg,#d8a9a0,#fff1e8 35%,#d59d95);border-radius:24px 24px 16px 16px;position:relative;box-shadow:15px 18px 25px #8c4c5b35;transform:rotate(8deg)}
+    .bottle:before{content:"";position:absolute;width:45px;height:32px;background:#59404a;top:-28px;left:35px;border-radius:7px 7px 2px 2px}.bottle:after{content:"GLOW\\A & GRACE\\A serum";white-space:pre;position:absolute;inset:72px 0 auto;text-align:center;font:600 13px/1.6 'Playfair Display';color:#80515e}
+    .spark{position:absolute;color:#fff;font-size:35px}.s1{top:20%;left:20%}.s2{right:13%;bottom:18%;font-size:24px}
+    .section{max-width:1160px;margin:auto;padding:68px 22px}.section-head{text-align:center;margin-bottom:30px}.section h2{font:700 34px 'Playfair Display';margin:8px 0}.section-head p{color:var(--muted);font-size:14px}
+    .categories{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.category{padding:26px;border-radius:18px;background:var(--cream);border:1px solid var(--line);text-align:center;cursor:pointer;transition:.2s}.category:hover{transform:translateY(-4px);box-shadow:0 12px 25px #a83d6212}.category .emoji{font-size:36px}.category h3{font:600 20px 'Playfair Display';margin:10px 0 4px}.category p{font-size:12px;color:var(--muted);margin:0}
+    .toolbar{display:flex;justify-content:space-between;gap:12px;align-items:center;margin:26px 0;flex-wrap:wrap}.search{flex:1;min-width:210px;padding:13px 16px;border:1px solid var(--line);border-radius:30px;outline-color:var(--pink)}select{padding:12px 15px;border:1px solid var(--line);border-radius:30px;background:white;color:var(--ink)}
+    .products{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.product{border:1px solid var(--line);border-radius:17px;overflow:hidden;background:white;transition:.2s}.product:hover{transform:translateY(-4px);box-shadow:0 14px 30px #7e3e5515}
+    .product-visual{height:190px;display:grid;place-items:center;background:linear-gradient(145deg,#fff3f5,#f8e0e8);font-size:68px}.product-info{padding:16px}.tag{font-size:10px;color:var(--rose);font-weight:700;text-transform:uppercase;letter-spacing:1px}.product h3{font:600 18px 'Playfair Display';margin:7px 0}.product p{font-size:12px;color:var(--muted);line-height:1.5;min-height:36px}.price-row{display:flex;justify-content:space-between;align-items:center;margin-top:12px}.price{font-weight:700;color:var(--rose)}.add{border:1px solid var(--rose);background:white;color:var(--rose);border-radius:20px;padding:8px 12px;cursor:pointer;font-size:11px;font-weight:700}.add:hover{background:var(--rose);color:white}
+    .banner{background:#4a2937;color:white;border-radius:22px;padding:36px;text-align:center}.banner h2{font:700 30px 'Playfair Display';margin:0 0 8px}.banner p{color:#f4dce4;font-size:13px}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.about-art{min-height:260px;border-radius:20px;background:linear-gradient(135deg,#f9dce5,#fff4f4);display:grid;place-items:center;font-size:95px}.about p{color:var(--muted);line-height:1.8;font-size:14px}
+    footer{background:#321f28;color:#f8eaf0;padding:35px 22px;text-align:center}footer p{font-size:12px;color:#d4b8c4}footer a{color:#fff}
+    .empty{text-align:center;color:var(--muted);grid-column:1/-1;padding:30px}.toast{position:fixed;bottom:20px;right:20px;background:#39232e;color:#fff;padding:13px 18px;border-radius:12px;opacity:0;transform:translateY(10px);transition:.25s;pointer-events:none}.toast.show{opacity:1;transform:none}
+    @media(max-width:800px){nav{display:none}.hero{grid-template-columns:1fr;text-align:center;padding-top:45px}.hero p{margin:0 auto 22px}.hero-art{min-height:260px}.orb{width:250px;height:250px}.products{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr}}
+    @media(max-width:480px){.categories{grid-template-columns:1fr}.products{gap:10px}.product-visual{height:145px}.product-info{padding:12px}.product h3{font-size:16px}.section{padding:48px 16px}.hero h1{font-size:39px}}
+  </style>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Store","name":"Glow & Grace Beauty Store","description":"Online beauty store for skincare, makeup and haircare products.","url":"https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/","priceRange":"₹₹","currenciesAccepted":"INR"}
+  </script>
+</head>
+<body>
+  <div class="topline">A LITTLE SELF-CARE, A LOT OF GLOW ✨ &nbsp; | &nbsp; BEAUTY FOR EVERYDAY</div>
+  <header><div class="nav"><a class="logo" href="#">Glow <span>&</span> Grace</a><nav><a href="#home">Home</a><a href="#categories">Categories</a><a href="#shop">Shop</a><a href="#about">About</a></nav><button class="cartbtn" onclick="showCart()">Bag (<span id="cartCount">0</span>)</button></div></header>
+  <main>
+    <section class="hero" id="home"><div><div class="eyebrow">Your daily beauty destination</div><h1>Glow naturally.<br>Feel beautifully.</h1><p>Discover feel-good skincare, makeup and haircare essentials that make your everyday routine a little more special.</p><a class="primary" href="#shop">Explore products</a></div><div class="hero-art"><div class="orb"><div class="bottle"></div></div><span class="spark s1">✦</span><span class="spark s2">✧</span></div></section>
+    <section class="section" id="categories"><div class="section-head"><div class="eyebrow">Find your favourites</div><h2>Shop by category</h2><p>Simple essentials for your beauty routine.</p></div><div class="categories">
+      <div class="category" onclick="filterCategory('Skincare')"><div class="emoji">🧴</div><h3>Skincare</h3><p>Cleanse, hydrate and glow</p></div>
+      <div class="category" onclick="filterCategory('Makeup')"><div class="emoji">💄</div><h3>Makeup</h3><p>Bring your look to life</p></div>
+      <div class="category" onclick="filterCategory('Haircare')"><div class="emoji">🫧</div><h3>Haircare</h3><p>Care for every strand</p></div>
+    </div></section>
+    <section class="section" id="shop"><div class="section-head"><div class="eyebrow">The beauty edit</div><h2>Our best-loved products</h2><p>Explore the collection and find your next favourite.</p></div>
+      <div class="toolbar"><input class="search" id="searchInput" type="search" placeholder="Search products..." aria-label="Search products"><select id="categorySelect" aria-label="Filter by category"><option value="All">All categories</option><option>Skincare</option><option>Makeup</option><option>Haircare</option></select><select id="sortSelect" aria-label="Sort products"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></div>
+      <div class="products" id="productGrid"></div>
+    </section>
+    <section class="section"><div class="banner"><h2>Your glow routine starts here.</h2><p>Discover everyday beauty favourites, picked with care.</p><a class="primary" href="#shop">Shop the collection</a></div></section>
+    <section class="section about" id="about"><div class="about-art">🌷</div><div><div class="eyebrow">A little about us</div><h2>Beauty that feels like you.</h2><p>Glow & Grace is a demo beauty-store website created for learning website design and SEO. Browse sample skincare, makeup and haircare products, try the search and filters, and explore how page titles, descriptions, headings and structured data help search engines understand a website.</p><a href="#shop" class="primary">Discover the collection</a></div></section>
+  </main>
+  <footer><div class="logo" style="color:#fff">Glow <span>&</span> Grace</div><p>Skincare · Makeup · Haircare</p><p>Demo store for SEO learning. Product names, prices and descriptions are sample content.</p><p>© <span id="year"></span> Glow & Grace Beauty Store</p></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+const products=[
+ {id:1,name:"Rose Glow Face Serum",category:"Skincare",price:499,emoji:"🧴",desc:"A lightweight serum for a fresh-looking glow."},
+ {id:2,name:"Daily Hydration Cream",category:"Skincare",price:349,emoji:"🫙",desc:"A soft, nourishing moisturiser for daily care."},
+ {id:3,name:"Gentle Face Cleanser",category:"Skincare",price:299,emoji:"🧼",desc:"A simple everyday cleansing essential."},
+ {id:4,name:"Velvet Matte Lipstick",category:"Makeup",price:399,emoji:"💄",desc:"A rich colour touch for your everyday look."},
+ {id:5,name:"Soft Shine Lip Gloss",category:"Makeup",price:249,emoji:"💋",desc:"A glossy finish for a fresh, polished look."},
+ {id:6,name:"Everyday Blush Palette",category:"Makeup",price:599,emoji:"🎨",desc:"A pretty pop of colour for your cheeks."},
+ {id:7,name:"Nourish Hair Shampoo",category:"Haircare",price:379,emoji:"🧴",desc:"A gentle wash for your hair-care routine."},
+ {id:8,name:"Silky Hair Conditioner",category:"Haircare",price:399,emoji:"🫧",desc:"A smooth-feel finishing step after shampoo."}
+];
+let cart=[];
+const grid=document.getElementById('productGrid');
+function renderProducts(){
+ const q=document.getElementById('searchInput').value.toLowerCase();
+ const cat=document.getElementById('categorySelect').value;
+ const sort=document.getElementById('sortSelect').value;
+ let list=products.filter(p=>(cat==='All'||p.category===cat)&&(p.name.toLowerCase().includes(q)||p.category.toLowerCase().includes(q)||p.desc.toLowerCase().includes(q)));
+ if(sort==='low')list.sort((a,b)=>a.price-b.price);
+ if(sort==='high')list.sort((a,b)=>b.price-a.price);
+ grid.innerHTML=list.length?list.map(p=>`<article class="product"><div class="product-visual" aria-hidden="true">${p.emoji}</div><div class="product-info"><div class="tag">${p.category}</div><h3>${p.name}</h3><p>${p.desc}</p><div class="price-row"><span class="price">₹${p.price}</span><button class="add" onclick="addToCart(${p.id})">Add to bag +</button></div></div></article>`).join(''):'<div class="empty">No products found. Try another search.</div>';
+}
+function filterCategory(cat){document.getElementById('categorySelect').value=cat;renderProducts();document.getElementById('shop').scrollIntoView({behavior:'smooth'});}
+function addToCart(id){const p=products.find(x=>x.id===id);cart.push(p);document.getElementById('cartCount').textContent=cart.length;notify(p.name+' added to your bag');}
+function showCart(){if(!cart.length){notify('Your bag is empty. Explore our products!');return;}const total=cart.reduce((sum,p)=>sum+p.price,0);notify('Bag: '+cart.length+' item(s) · Total ₹'+total);}
+function notify(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.classList.remove('show'),2600);}
+document.getElementById('searchInput').addEventListener('input',renderProducts);
+document.getElementById('categorySelect').addEventListener('change',renderProducts);
+document.getElementById('sortSelect').addEventListener('change',renderProducts);
+document.getElementById('year').textContent=new Date().getFullYear();
+renderProducts();
+</script>
+</body>
+</html>
